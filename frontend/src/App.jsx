@@ -7,8 +7,6 @@ export default function App() {
     <>
       <div className="page-container">
         <PokemonFinder />
-        {/* <PokemonFinder /> */}
-        {/* <PokemonFinder /> */}
       </div>
     </>
   );
