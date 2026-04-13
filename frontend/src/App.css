@@ -1,0 +1,167 @@
+h1 {
+  color: white;
+  text-align: center;
+}
+
+p {
+  color: black;
+}
+
+li {
+  color: black;
+  list-style: none;
+}
+
+ol {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+}
+
+.main-page-container {
+  width: 900px;
+  height: 100%;
+  padding: 30px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.pokemon-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.input-container {
+  margin-top: 20px;
+}
+
+.search-input {
+  margin-right: 5px;
+  border-radius: 10px;
+  font-size: 20px;
+  padding: 5px;
+}
+
+.search-pokemon-button {
+  background-color: white;
+  color: black;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  padding: 5px;
+  width: 100px;
+}
+
+.search-pokemon-button::after {
+  content: attr(data-text);
+  position: absolute;
+  top: 10px;
+  left: 0px;
+  width: 100%;
+  height: 100%;
+  color: black;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.search-pokemon-button:hover {
+  cursor: pointer;
+}
+
+.disabledButton {
+  background-color: gray;
+  color: white;
+  cursor: progress;
+  padding: 5px;
+  border-radius: 10px;
+  border: none;
+  box-shadow: 0px 0px 10px 0px grey;
+  width: 100px;
+  font-size: 20px;
+}
+
+.pokemon-form p {
+  margin-top: 20px;
+}
+
+.active-pokemon-tittle {
+  color: white;
+  margin-bottom: 30px;
+  font-size: 40px;
+}
+
+.stat-container {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+  background-color: white;
+  padding: 10px;
+
+  width: 100px;
+
+  font-size: 15px;
+
+  border-radius: 10px;
+}
+
+.pokemon-sprite-container {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.pokemon-sprite {
+  height: 200px;
+  width: 200px;
+  margin-right: 50px;
+}
+
+.show-moves {
+  cursor: pointer;
+  margin-top: 20px;
+  margin-bottom: 20px;
+
+  border-radius: 10px;
+  border: none;
+
+  background-color: white;
+
+  width: 200px;
+  height: 50px;
+}
+
+.move-list-ul {
+  background-color: white;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  list-style: none;
+
+  gap: 10px;
+  margin-top: 50px;
+  padding: 10px;
+
+  border-radius: 10px;
+
+  width: 900px;
+}
+
+.move-list-li {
+  background-color: rgb(191, 194, 45);
+  color: black;
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  height: 60px;
+  font-size: 20px;
+  font-weight: 700;
+
+  border-radius: 8px;
+}
